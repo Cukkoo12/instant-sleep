@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.cukkoo.instantsleep.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BedBlockMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
