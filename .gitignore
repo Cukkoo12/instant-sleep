@@ -1,0 +1,17 @@
+CLAUDE.md
+CLAUDE-*.md
+
+# Build outputs
+*/build/
+*/.gradle/
+*/run/
+*/out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+!gradle/wrapper/gradle-wrapper.jar
+!*/gradle/wrapper/gradle-wrapper.jar

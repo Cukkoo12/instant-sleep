@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "instantsleep",
+  "version": "1.0.0",
+  "name": "InstantSleep",
+  "description": "Right-click a bed to instantly skip to morning.",
+  "authors": ["Cukkoo"],
+  "contact": {
+    "sources": "https://github.com/Cukkoo12/instant-sleep"
+  },
+  "license": "MIT",
+  "icon": "assets/instantsleep/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cukkoo.instantsleep.InstantSleep"]
+  },
+  "mixins": ["instantsleep.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.5",
+    "fabric-api": ">=0.145.4",
+    "minecraft": ">=26.1.0"
+  }
+}
