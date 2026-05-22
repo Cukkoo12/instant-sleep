@@ -12,17 +12,24 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 minecraft {
     mappings channel: 'official', version: project.minecraft_version
     runs {
-        configureEach {
-            workingDir project.file('run')
-            property 'forge.enabledGameTestNamespaces', project.mod_id
+        client {
+            workingDirectory project.file('run')
+            mods {
+                instantsleep { source sourceSets.main }
+            }
         }
-        client {}
-        server { args '--nogui' }
+        server {
+            workingDirectory project.file('run')
+            args '--nogui'
+            mods {
+                instantsleep { source sourceSets.main }
+            }
+        }
     }
 }
 
 dependencies {
-    minecraft "net.minecraftforge:forge:${project.forge_version}"
+    minecraft "net.minecraftforge:forge:${project.minecraft_version}-${project.forge_version}"
 }
 
 processResources {
